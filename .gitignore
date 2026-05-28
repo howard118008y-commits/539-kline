@@ -2,3 +2,8 @@ draws_cache.json
 __pycache__/
 *.pyc
 .DS_Store
+
+# Claude Code local memory (project knowledge graph, not for sharing)
+.claude/memory.json
+.claude/cache/
+.claude/sessions/
